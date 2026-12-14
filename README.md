@@ -1,10 +1,11 @@
-<h1 align="center">Hi, I'm Angelic 👩🏾‍💻</h1>
+<img src="assets/banner.svg" width="100%" alt="Hi, I'm Angelic 👩🏾‍💻 — Angelic Charles, visionbyangelic">
+
 <p align="center">
   <b>Computational Neuroscience & Machine Learning Researcher</b><br>
   Building systems that probe how intelligence emerges — in biological and artificial networks.
 </p>
 
----
+<img src="assets/synapses.svg" width="100%" alt="Signals in a neural network">
 
 ## 🧠 About Me
 
@@ -28,7 +29,7 @@ I bring a dual foundation in **Biochemistry** and **Software Engineering** to th
 **Mission**  
 I build research-grade computational models at the intersection of biological neural systems and machine learning, with the goal of advancing both scientific understanding and practical neuro-inspired AI. Currently preparing for an MSc in Computational Neuroscience.
 
----
+<img src="assets/spikes.svg" width="100%" alt="Spike raster">
 
 ## 🛠️ Tools & Stack
 
@@ -41,17 +42,17 @@ I build research-grade computational models at the intersection of biological ne
 | **Computer Vision** | OpenCV, YOLOv8, MediaPipe, Grad-CAM |
 | **Web & Deployment** | FastAPI, Streamlit, Gradio, React |
 | **Hardware & 3D** | Blender, Arduino, Raspberry Pi |
----
+<img src="assets/connectome-fly.svg" width="100%" alt="Fruit fly flying over a connectome">
 
 ## 🗂️ Selected Projects
 
 ### 🧠 Neuroscience & Cognitive AI
 - **[Embodied Morphological Navigation (EM-NAV)](https://github.com/visionbyangelic/em-nav-representation-geometry)** — SNN agent in a 3D Blender environment studying emergent spatial representations and grid/place cell dynamics.
+  🎬 [2-min explainer on YouTube: I Gave a Tiny AI Brain Rules and No Map at All. Can It Escape the Maze?](https://youtu.be/ssZD4YcOeYo)
 - **[Connectome-to-Behavior: Closed-Loop Whole-Brain Emulation ](https://github.com/visionbyangelic/ConnectomeToBehaviour)** — Closed-loop whole-brain emulation of the fruit fly: connecting a real biological wiring diagram to a physical body simulation to produce natural behaviors.
   <a href="https://youtu.be/EQUII5BMLlA"><img src="https://raw.githubusercontent.com/visionbyangelic/ConnectomeToBehaviour/main/assets/connectome-youtube-thumbnail.jpg" alt="How Much of a Fly's Behaviour Comes From Wiring? | Fly Brain Simulation, 2-minute explainer on YouTube" width="480"></a>
   <br>🎬 [2-min explainer on YouTube: How Much of a Fly's Behaviour Comes From Wiring?](https://youtu.be/EQUII5BMLlA)
 - **[Brain Aging Modeling](https://github.com/visionbyangelic/brain-aging)** — Computational and statistical modeling of structural and functional neural markers across aging trajectories.
-- **[Neuro-Fatigue Prediction](https://github.com/visionbyangelic/Neuro-Fatigue-Prediction)** — Cognitive fatigue detection from raw EEG using 1D-CNNs and MNE-Python.
 - **[Multimodal Emotion Recognition (Emotiwave)](https://github.com/visionbyangelic/Multimodal-Emotion-Recognition)** — Cross-modal attention and robust fusion under sensor failure ([Preprint](https://orcid.org/0009-0008-7279-9663)).
 
 ### 🤖 Applied AI & Vision
@@ -68,7 +69,7 @@ I build research-grade computational models at the intersection of biological ne
 * **CAMERA MRI Africa (SPARK Academy)**: AI in Medical Imaging Fellow (in partnership with McGill University and mailab.io).
 * **Neuromatch Academy**: Computational Neuroscience Alumni (Interactive Track, Pod Impundulu-Carob).
 
----
+<img src="assets/brainwaves.svg" width="100%" alt="Brain waves">
 
 ## 🎤 Presentations & ✍️ Writing
 
@@ -82,11 +83,12 @@ I build research-grade computational models at the intersection of biological ne
 
 ## 🌐 Connect
 
-[![Email](https://img.shields.io/badge/Email-visionbyangelic%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:visionbyangelic@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Angelic%20C-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/angeliccharles)
-[![Twitter](https://img.shields.io/badge/Twitter-@visionbyangelic-1DA1F2?style=flat-square&logo=twitter)](https://twitter.com/visionbyangelic)
-[![Discord](https://img.shields.io/badge/Discord-@geekingmoon-5865F2?style=flat-square&logo=discord)](https://discord.com/users/geekingmoon)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--7279--9663-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0009-0008-7279-9663)
+[![Email](https://img.shields.io/badge/Email-visionbyangelic%40gmail.com-1B1F3B?style=flat-square&labelColor=8F84DA&logo=gmail&logoColor=white)](mailto:visionbyangelic@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Angelic%20C-1B1F3B?style=flat-square&labelColor=8F84DA&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angeliccharles)
+[![Twitter](https://img.shields.io/badge/Twitter-@visionbyangelic-1B1F3B?style=flat-square&labelColor=8F84DA&logo=twitter&logoColor=white)](https://twitter.com/visionbyangelic)
+[![Discord](https://img.shields.io/badge/Discord-@geekingmoon-1B1F3B?style=flat-square&labelColor=8F84DA&logo=discord&logoColor=white)](https://discord.com/users/geekingmoon)
+[![Telegram](https://img.shields.io/badge/Telegram-Neuroscience%20Resources-1B1F3B?style=flat-square&labelColor=8F84DA&logo=telegram&logoColor=white)](https://t.me/neuroscienceresources)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--7279--9663-1B1F3B?style=flat-square&labelColor=8F84DA&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-7279-9663)
 
 ---
 
