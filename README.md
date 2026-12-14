@@ -48,10 +48,11 @@ I build research-grade computational models at the intersection of biological ne
 
 ### 🧠 Neuroscience & Cognitive AI
 - **[Embodied Morphological Navigation (EM-NAV)](https://github.com/visionbyangelic/em-nav-representation-geometry)** — SNN agent in a 3D Blender environment studying emergent spatial representations and grid/place cell dynamics.
-  🎬 [2-min explainer on YouTube: I Gave a Tiny AI Brain Rules and No Map at All. Can It Escape the Maze?](https://youtu.be/ssZD4YcOeYo)
+  <a href="https://youtu.be/ssZD4YcOeYo"><img src="https://raw.githubusercontent.com/visionbyangelic/em-nav-representation-geometry/main/assets/em-nav-youtube-thumbnail.jpg" alt="I Gave a Tiny AI Brain Rules and No Map at All. Can It Escape the Maze? EM-NAV 2-minute explanation video on YouTube" width="480"></a>
+  <br>🎬 Tap the thumbnail to watch the 2-minute explanation video on YouTube.
 - **[Connectome-to-Behavior: Closed-Loop Whole-Brain Emulation ](https://github.com/visionbyangelic/ConnectomeToBehaviour)** — Closed-loop whole-brain emulation of the fruit fly: connecting a real biological wiring diagram to a physical body simulation to produce natural behaviors.
   <a href="https://youtu.be/EQUII5BMLlA"><img src="https://raw.githubusercontent.com/visionbyangelic/ConnectomeToBehaviour/main/assets/connectome-youtube-thumbnail.jpg" alt="How Much of a Fly's Behaviour Comes From Wiring? | Fly Brain Simulation, 2-minute explainer on YouTube" width="480"></a>
-  <br>🎬 [2-min explainer on YouTube: How Much of a Fly's Behaviour Comes From Wiring?](https://youtu.be/EQUII5BMLlA)
+  <br>🎬 Tap the thumbnail to watch the 2-minute explanation video on YouTube.
 - **[Brain Aging Modeling](https://github.com/visionbyangelic/brain-aging)** — Computational and statistical modeling of structural and functional neural markers across aging trajectories.
 - **[Multimodal Emotion Recognition (Emotiwave)](https://github.com/visionbyangelic/Multimodal-Emotion-Recognition)** — Cross-modal attention and robust fusion under sensor failure ([Preprint](https://orcid.org/0009-0008-7279-9663)).
 
@@ -74,6 +75,7 @@ I build research-grade computational models at the intersection of biological ne
 ## 🎤 Presentations & ✍️ Writing
 
 * **[NSN Conference (2026)](https://www.nsn-nigeria.org)**: Accepted for oral presentation on structural brain-aging modeling and cross-dataset generalization.
+* **Rastuc Labs Computational Neuroscience Workshop (2026)**: Accepted to present EM-NAV, emergent spatial representations in a spiking neural network agent.
 * **[Research As Stories](https://x.com/researchasstory)**: Digital publication deconstructing peer-reviewed computational neuroscience into clear scientific narratives.
 * **[Medium](https://medium.com/@visionbyangelic)**: Technical essays on biosignal processing, cognitive architectures, and neuropsychology.
 * **[Hashnode](https://nerdyalgorithm.hashnode.dev)**: Applied data science tutorials and engineering guides.
