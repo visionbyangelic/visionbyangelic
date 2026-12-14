@@ -54,7 +54,7 @@ I build research-grade computational models at the intersection of biological ne
   <a href="https://youtu.be/EQUII5BMLlA"><img src="https://raw.githubusercontent.com/visionbyangelic/ConnectomeToBehaviour/main/assets/connectome-youtube-thumbnail.jpg" alt="How Much of a Fly's Behaviour Comes From Wiring? | Fly Brain Simulation, 2-minute explainer on YouTube" width="480"></a>
   <br>🎬 Tap the thumbnail to watch the 2-minute explanation video on YouTube.
 - **[Brain Aging Modeling](https://github.com/visionbyangelic/brain-aging)** — Computational and statistical modeling of structural and functional neural markers across aging trajectories.
-- **[Multimodal Emotion Recognition (Emotiwave)](https://github.com/visionbyangelic/Multimodal-Emotion-Recognition)** — Cross-modal attention and robust fusion under sensor failure ([Preprint](https://orcid.org/0009-0008-7279-9663)).
+- **[Multimodal Emotion Recognition (Emotiwave)](https://github.com/visionbyangelic/Multimodal-Emotion-Recognition)** — Cross-modal attention and robust fusion under sensor failure.
 
 ### 🤖 Applied AI & Vision
 * **[OralSight V1](https://github.com/visionbyangelic/computer-vision-projects)**: Research prototype evaluating lightweight CNNs (MobileNetV2) and Grad-CAM interpretability for oral lesion classification.
