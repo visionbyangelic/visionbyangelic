@@ -1,9 +1,9 @@
-<img src="assets/banner.svg" width="100%" alt="Hi, I'm Angelic 👩🏾‍💻 — Angelic Charles, visionbyangelic">
-
+<h1 align="center">Hi, I'm Angelic 👩🏾‍💻</h1>
 <p align="center">
   <b>Computational Neuroscience & Machine Learning Researcher</b><br>
   Building systems that probe how intelligence emerges — in biological and artificial networks.
 </p>
+
 
 <img src="assets/synapses.svg" width="100%" alt="Signals in a neural network">
 
@@ -50,10 +50,15 @@ I build research-grade computational models at the intersection of biological ne
 - **[Embodied Morphological Navigation (EM-NAV)](https://github.com/visionbyangelic/em-nav-representation-geometry)** — SNN agent in a 3D Blender environment studying emergent spatial representations and grid/place cell dynamics.
   <a href="https://youtu.be/ssZD4YcOeYo"><img src="https://raw.githubusercontent.com/visionbyangelic/em-nav-representation-geometry/main/assets/em-nav-youtube-thumbnail.jpg" alt="I Gave a Tiny AI Brain Rules and No Map at All. Can It Escape the Maze? EM-NAV 2-minute explanation video on YouTube" width="480"></a>
   <br>🎬 Tap the thumbnail to watch the 2-minute explanation video on YouTube.
+  
 - **[Connectome-to-Behavior: Closed-Loop Whole-Brain Emulation ](https://github.com/visionbyangelic/ConnectomeToBehaviour)** — Closed-loop whole-brain emulation of the fruit fly: connecting a real biological wiring diagram to a physical body simulation to produce natural behaviors.
   <a href="https://youtu.be/EQUII5BMLlA"><img src="https://raw.githubusercontent.com/visionbyangelic/ConnectomeToBehaviour/main/assets/connectome-youtube-thumbnail.jpg" alt="How Much of a Fly's Behaviour Comes From Wiring? | Fly Brain Simulation, 2-minute explainer on YouTube" width="480"></a>
   <br>🎬 Tap the thumbnail to watch the 2-minute explanation video on YouTube.
+
+  
 - **[Brain Aging Modeling](https://github.com/visionbyangelic/brain-aging)** — Computational and statistical modeling of structural and functional neural markers across aging trajectories.
+
+  
 - **[Multimodal Emotion Recognition (Emotiwave)](https://github.com/visionbyangelic/Multimodal-Emotion-Recognition)** — Cross-modal attention and robust fusion under sensor failure.
 
 ### 🤖 Applied AI & Vision
